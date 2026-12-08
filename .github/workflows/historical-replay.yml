@@ -1,0 +1,22 @@
+name: Historical incident replay
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install -e '.[dev]'
+      - run: python -m evaluation.real_incidents --download
+      - uses: actions/upload-artifact@v4
+        with:
+          name: historical-replay-results
+          path: reports/real_incident_replay.json
+          if-no-files-found: error

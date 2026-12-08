@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "governed-enterprise-agent"
+version = "0.1.0"
+description = "Employee operations agent with scoped tools, approvals and evaluation"
+requires-python = ">=3.10"
+authors = [{name = "K VINAY REDDY"}]
+dependencies = ["fastapi>=0.115,<1", "uvicorn>=0.30,<1", "pydantic>=2.9,<3", "httpx>=0.27,<1", "opentelemetry-api>=1.27,<2"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "matplotlib>=3.8,<4"]
+
+[tool.setuptools.packages.find]
+include = ["ops_agent*"]
+
+[tool.setuptools.package-data]
+ops_agent = ["console.html"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

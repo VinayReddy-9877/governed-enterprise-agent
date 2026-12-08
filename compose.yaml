@@ -1,0 +1,11 @@
+services:
+  ops:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      OPS_DEMO: "1"
+    volumes:
+      - ops-state:/app/state
+volumes:
+  ops-state:

@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.egg-info/
+.env
+state/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite*
+.coverage
+build/
+dist/
+ci-results/
+review-candidates.jsonl
+review-labels.jsonl
+/data/*.csv
+/data/*.zip
+
+# Reproducible report outputs
+/reports/benchmark_summary.json
+/reports/tool_effort.png

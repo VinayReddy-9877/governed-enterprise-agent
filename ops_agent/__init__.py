@@ -1,0 +1,1 @@
+"""Employee operations platform."""

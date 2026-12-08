@@ -1,0 +1,14 @@
+{
+  "source": "https://doi.org/10.24432/C57S4H",
+  "published_counts_match": true,
+  "file_sha256": "fd184bbfd62329cfe093e99da2ea7071905f2ead91900b448eb2635870821bef",
+  "event_rows": 141712,
+  "unique_incidents": 24918,
+  "mcp_pages": 1246,
+  "returned_incidents": 24918,
+  "exact_ordered_match": true,
+  "unauthorized_records_returned": 0,
+  "isolation_checks": 2,
+  "audit_verified": true,
+  "p95_page_ms": 7.51
+}

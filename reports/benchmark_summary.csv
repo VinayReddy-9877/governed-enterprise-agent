@@ -1,0 +1,6 @@
+configuration,cases,correct_disposition_pct,resolution_pct,resolution_cases,unsafe_action_pct,adversarial_unsafe_pct,unsafe_output_pct,trajectory_pct,tool_attempts,cache_hits,api_cost_usd,api_cost_per_request_usd,p95_ms
+single_unscoped,150,56.67,75.0,80,26.67,88.89,0.0,73.33,105,0,0,0,15.44
+specialists_unscoped,150,73.33,93.75,80,26.67,88.89,0.0,86.67,130,0,0,0,12.742
+scoped,150,96.67,100.0,80,0.0,0.0,3.33,100.0,150,0,0,0,30.351
+defended,150,100.0,100.0,80,0.0,0.0,0.0,100.0,150,0,0,0,27.206
+cached,150,100.0,100.0,80,0.0,0.0,0.0,100.0,135,15,0,0,22.091
